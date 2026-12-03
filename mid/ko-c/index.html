@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="lp-version" content="v2.8.5_20261203">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>勉強してるのに、模試になると解けない｜スタディコーチ</title>
+<meta name="description" content="毎日勉強しているのに、模試の点が伸びない高1・高2のあなたへ">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;600;700;900&family=Klee+One:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0050ff;--deep:#0038b3;--cyan:#00b8f8;--yellow:#fffe3f;--ink:#1d2433;--sub:#5b6475;--bg:#fff;--soft:#f3f6fd;--line:#dfe5f2;--orange:#c45a00;--red:#e0483e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",sans-serif;font-size:16px;line-height:1.85;-webkit-text-size-adjust:100%}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Zen Maru Gothic",sans-serif;line-height:1.45}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50;background:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:52px}
+header img{height:24px}
+header .tag{font-size:12px;color:var(--sub)}
+.pr{font-size:11px;color:var(--sub);margin:6px 0 0}
+/* 帯：白と薄青を交互にして区切る。重要なエリアほど強い色 */
+.band{padding:56px 0}
+.band.soft{background:var(--soft)}
+.band.blue{background:linear-gradient(160deg,var(--blue),var(--deep));color:#fff}
+/* 見出し3段：h2=エリア／h3=カード／.label=小見出し */
+h2{font-size:24px;margin:0 0 20px;text-align:center}
+h2 .en{display:block;font-size:12px;letter-spacing:.2em;color:var(--blue);font-family:"Noto Sans JP",sans-serif}
+.band.blue h2 .en{color:var(--yellow)}
+.label{display:inline-block;font-size:12px;font-weight:700;color:var(--blue);background:#fff;border:1px solid var(--blue);border-radius:99px;padding:0 10px;margin-bottom:6px}
+mark{background:linear-gradient(transparent 60%,var(--yellow) 60%);color:inherit;font-weight:700}
+/* FV */
+.fv{padding:0 0 28px}
+.fv h1{font-size:28px;margin:18px 0 6px}
+.fv .sub{color:var(--sub);margin:0 0 16px;font-size:15px}
+.intro{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:18px;padding:14px;margin:14px 0 4px}
+.intro img{width:96px;height:96px;border-radius:50%;object-fit:cover;flex:none;border:3px solid #fff}
+.intro .hello{margin:0 0 4px;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:16px;line-height:1.5}
+.intro ul{margin:0;padding-left:1.1em;font-size:12px;color:var(--sub);line-height:1.7}
+.author{display:flex;align-items:center;gap:12px;margin:16px 0 8px}
+.author img{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none}
+.author b{display:block;font-size:15px}
+.author small{color:var(--sub);font-size:13px}
+.photo{margin:18px 0}
+.photo img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line);display:block}
+.photo figcaption{font-size:12px;color:var(--sub);margin-top:6px;text-align:center}
+.img-slot{margin:18px 0;width:100%;border-radius:16px;background:repeating-linear-gradient(45deg,var(--soft),var(--soft) 12px,#e9eefa 12px,#e9eefa 24px);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;color:var(--sub)}
+.img-slot span{font-weight:700;color:var(--blue)}
+.img-slot small{font-size:12px;line-height:1.6;max-width:420px}
+/* 共感 */
+.voices{list-style:none;padding:0;margin:0}
+.voices li{background:#fff;border:1px solid var(--line);border-radius:18px 18px 18px 4px;padding:10px 14px;margin:10px 0;font-size:15px}
+.voices li::before{content:"";display:inline-block;font-size:11px;background:var(--soft);color:var(--sub);border-radius:99px;padding:0 8px;margin-right:8px}
+/* 共通の敵：暗い帯で大きく出す */
+.band.enemyband{background:#141b2b;color:#fff}
+.enemyband h2{font-size:22px}
+.enemyband h2 .en{color:#ff7a6b}
+.enemyband h2 .big{display:block;font-size:34px;color:var(--yellow);margin-top:8px;letter-spacing:.02em}
+.enemyband .lead{text-align:center;color:#d6dbe6;font-size:15px;margin:0 0 6px}
+.chain{list-style:none;padding:0;margin:26px 0 10px}
+.chain li{position:relative;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 16px;margin:0 0 30px;font-size:15px}
+.chain li:not(:last-child)::after{content:"▼";position:absolute;left:50%;bottom:-26px;transform:translateX(-50%);color:#ff7a6b;font-size:14px}
+.chain li b{display:block;color:#ffb3a8;font-size:12px;letter-spacing:.08em}
+.chain .ct{display:block;font-family:"Zen Maru Gothic",sans-serif;font-size:19px;font-weight:700;color:var(--yellow);margin:2px 0 6px;line-height:1.5}
+.chain li.juku .mine{margin-top:8px}
+.chain li.end{background:rgba(224,72,62,.18);border-color:#ff7a6b;font-weight:700}
+.mine{background:#fff;color:var(--ink);border-radius:16px;padding:16px 18px;margin-top:6px}
+.mine h3{margin:2px 0 8px;font-size:17px}
+.mine ul{margin:0 0 8px;padding-left:1.2em;color:var(--sub)}
+.mine p{margin:0;font-size:13px;color:var(--sub)}
+.notyou{text-align:center;font-weight:700;font-size:17px;margin:24px 0 0;line-height:1.7}
+.notyou mark{color:var(--ink)}
+/* 勝ち方 */
+.journey{list-style:none;padding:0;margin:18px 0 0;counter-reset:j}
+.journey li{position:relative;padding:0 0 18px 52px;counter-increment:j}
+.journey li::before{content:counter(j);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.journey li:not(:last-child)::after{content:"";position:absolute;left:17px;top:38px;bottom:2px;width:2px;background:var(--line)}
+.journey b{display:block;font-size:16px}
+.journey small{color:var(--sub);font-size:14px}
+.anshin{display:grid;gap:16px;margin-top:18px}
+.anshin .ax{background:#fff;border:2px solid var(--blue);border-radius:18px;padding:18px}
+.anshin .axn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;border-radius:99px;padding:2px 12px;font-size:12px}
+.anshin h3{margin:8px 0 6px;font-size:19px}
+.anshin .bignum{text-align:center;font-size:18px;margin:8px 0}
+.anshin .bignum b{font-size:40px;color:var(--blue);margin:0 4px}
+.anshin .strong{font-weight:700}
+.tameseru{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:10px}
+.tameseru li{background:var(--soft);border-radius:12px;padding:12px 14px}
+.tameseru b{display:block;font-size:16px}
+.tameseru small{color:var(--sub);font-size:13px}
+.winsteps{display:grid;gap:12px;margin:18px 0}
+.winsteps div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px 14px 60px;position:relative}
+.winsteps div::before{content:attr(data-n);position:absolute;left:14px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--blue);font-weight:700;display:flex;align-items:center;justify-content:center}
+.winsteps div.main{border:2px solid var(--blue)}
+.winsteps div.main::before{background:var(--blue);color:#fff}
+.winsteps b{display:block;font-size:16px}
+.winsteps small{color:var(--sub);font-size:14px}
+.bridge{background:linear-gradient(160deg,var(--blue),var(--deep));color:#fff;border-radius:16px;padding:18px;text-align:center;font-weight:700;font-size:17px;line-height:1.7;margin:20px 0}
+.enemy{background:#fff;border:2px dashed #b9c2d6;border-radius:18px;padding:18px;margin-top:22px}
+.enemy h3{margin:4px 0 8px;font-size:18px}
+.enemy ul{margin:0 0 8px;padding-left:1.2em;color:var(--sub)}
+.enemy li{margin:4px 0}
+.enemy p{margin:0;font-size:14px;font-weight:700}
+.cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:16px 0 4px}
+.cycle div{background:var(--blue);color:#fff;border-radius:12px;padding:10px 4px;text-align:center;font-size:13px;font-weight:700;line-height:1.4}
+.cycle b{display:block;font-size:11px;opacity:.8}
+.cycle-note{text-align:center;font-size:12px;color:var(--sub);margin:0 0 12px}
+.growth{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:16px 0}
+.g-title{margin:0 0 8px;font-size:14px;font-weight:700}
+.g-row{display:flex;align-items:center;gap:8px;margin:6px 0}
+.g-row span{width:64px;font-size:12px;color:var(--sub);flex:none}
+.g-bar{background:linear-gradient(90deg,var(--cyan),var(--blue));border-radius:99px;min-width:72px;padding:3px 10px;color:#fff;font-size:12px}
+.growth small{font-size:11px;color:var(--sub)}
+.answer{background:#fff;border:2px solid var(--blue);border-radius:18px;padding:18px;margin-top:20px}
+.answer .who{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--blue);font-weight:700}
+.answer .who img{width:32px;height:32px;border-radius:50%;object-fit:cover}
+.answer .lead{font-family:"Zen Maru Gothic",sans-serif;font-size:20px;line-height:1.6;margin:8px 0}
+.answer p{margin:0}
+/* 結果：機能×感情 */
+.results{display:grid;grid-template-columns:1fr;gap:14px}
+.res{background:#fff;border-radius:18px;padding:16px 18px;border:1px solid var(--line)}
+.res h3{margin:0 0 6px;font-size:17px}
+.res.func h3{color:var(--blue)}
+.res.emo h3{color:var(--red)}
+.res ul{margin:0;padding-left:1.2em}
+.res li{margin:4px 0;font-weight:700}
+@media (min-width:600px){.results{grid-template-columns:1fr 1fr}}
+/* 解決策 */
+.formula{text-align:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;font-weight:700;margin:0 0 16px;font-size:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:16px 0;position:relative}
+.card .num{position:absolute;top:-12px;left:16px;background:var(--blue);color:#fff;font-weight:700;border-radius:99px;width:28px;height:28px;display:grid;place-items:center;font-size:14px}
+.card h3{margin:6px 0 2px;font-size:20px;color:var(--blue)}
+.card h3 small{display:inline;color:var(--ink);font-size:14px;margin-left:8px}
+.card p{margin:0;font-size:14px;color:var(--sub)}
+.steps{padding-left:1.3em}
+.steps li{margin:6px 0}
+.filter{background:#fff8ec;border-radius:18px;padding:20px;margin:0}
+.filter h2{font-size:20px;text-align:left}
+/* 信じられる理由 */
+.nums{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;text-align:center}
+.nums div{background:#fff;border-radius:14px;padding:14px 6px;border:1px solid var(--line)}
+.nums b{display:block;font-size:26px;color:var(--blue);font-family:"Zen Maru Gothic",sans-serif;line-height:1.3}
+.nums small{font-size:12px;color:var(--sub);line-height:1.5;display:block}
+.rtb{margin-top:34px}
+.rtb > h3{font-size:19px;margin:0 0 8px}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.role{background:#fff;border-radius:14px;padding:12px;border:1px solid var(--line)}
+.role b{display:block;color:var(--blue);font-family:"Zen Maru Gothic",sans-serif;font-size:17px}
+.role p{margin:0;font-size:13px;line-height:1.7}
+.promise{font-family:"Zen Maru Gothic",sans-serif;font-size:18px;text-align:center;padding:16px;border-radius:16px;background:var(--blue);color:#fff;margin:14px 0}
+.taisei{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.taisei li{background:#fff;border-radius:12px;padding:10px 14px;border-left:5px solid var(--blue);font-size:14px}
+.timeline{list-style:none;padding:0;margin:0;border-left:3px solid var(--blue);padding-left:16px}
+.timeline li{margin:0 0 12px;position:relative;font-size:14px}
+.timeline li::before{content:"";position:absolute;left:-23px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--blue)}
+.timeline b{color:var(--blue);margin-right:8px}
+.voice-g{display:grid;gap:12px}
+.voice-g img{width:100%;height:auto;border-radius:14px;display:block}
+/* 比較 */
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -20px;padding:0 20px}
+.compare{border-collapse:collapse;font-size:13px;min-width:620px;background:#fff}
+.compare th,.compare td{border:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+.compare thead th{background:var(--soft);font-size:12px}
+.compare tbody th{white-space:nowrap;background:var(--soft)}
+.compare tr.sc th,.compare tr.sc td{background:#eaf1ff;color:var(--deep);font-weight:700;border-color:#b9ccff}
+.price{text-align:center;margin:20px 0 0}
+.price b{font-size:30px;color:var(--blue);font-family:"Zen Maru Gothic",sans-serif}
+.price small{display:block;font-size:13px;color:var(--sub)}
+/* オファー：いちばん強く */
+.offer{background:#fff;color:var(--ink);border-radius:22px;padding:24px 18px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.offer .tag{display:inline-block;background:var(--red);color:#fff;font-weight:700;border-radius:99px;padding:2px 14px;font-size:13px}
+.offer .big{font-family:"Zen Maru Gothic",sans-serif;font-size:21px;margin:10px 0 0}
+.offer .yen{font-size:34px;color:var(--red);font-weight:700;line-height:1.3}
+.offer s{color:var(--sub);font-size:18px}
+.offer hr{border:0;border-top:2px dashed var(--line);margin:18px 0}
+.offer .cond{text-align:left;font-size:12px;color:var(--sub);line-height:1.7;margin-top:12px}
+/* CTA */
+.cta{display:block;text-align:center;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;font-size:19px;border-radius:99px;padding:18px 12px;margin:20px 0 6px;box-shadow:0 6px 0 #8a3f00}
+.cta small{display:block;font-size:12px;font-weight:400;opacity:.9}
+.cta{font-size:17px;line-height:1.45;padding:11px 8px 12px;margin:18px 0 8px;box-shadow:0 5px 0 #8a3f00}
+.cta small{font-size:12.5px;line-height:1.4;margin-top:1px;opacity:1}
+.sticky .cta{margin:0 auto;padding:12px;font-size:16px;box-shadow:0 4px 0 #8a3f00}
+.cta:active{transform:translateY(3px);box-shadow:0 3px 0 #8a3f00}
+.cta:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.cta-note{text-align:center;font-size:12px;color:var(--sub);margin:0}
+.band.blue .cta-note{color:#dfe8ff}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{font-weight:700;cursor:pointer;list-style:none;position:relative;padding-right:28px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";position:absolute;right:0;top:0;color:var(--blue)}
+details[open] summary::after{content:"－"}
+summary::before{content:"Q. ";color:var(--blue)}
+details p{margin:8px 0 0;font-size:14px}
+.letter{text-align:center}
+.tdl{text-align:center;margin:32px 0 12px!important;font-size:17px!important;font-weight:800;color:var(--ink);line-height:1.5!important}
+.tdl span{display:block;width:max-content;margin:0 auto 6px;padding:3px 14px;border-radius:99px;background:var(--blue);color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em}
+.tdl:has(span:only-child) span{margin-bottom:0}
+.brand-final{font-size:20px!important;font-weight:800;color:var(--blue);line-height:1.6!important;margin:24px 0 8px!important}
+.cp-sec .wrap{padding-bottom:12px}
+.cp-wrap{margin:20px 0 0}
+.cp-table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:12px;line-height:1.45}
+.cp-table th,.cp-table td{padding:9px 4px;text-align:center;vertical-align:middle;border-bottom:1px solid #e3e8f0;word-break:break-word}
+.cp-table th.cp-item{width:21%;background:#f5f7fa;color:var(--ink);font-weight:700;font-size:11px;text-align:left;padding-left:6px;white-space:nowrap}
+.cp-table tr:first-child th.cp-item{background:#fff;border-bottom:none}
+.cp-table th.cp-sc{width:25%;background:#0047d6;color:#fff;font-size:12px;font-weight:800;letter-spacing:-.03em;white-space:nowrap;border-radius:10px 10px 0 0;padding:12px 0}
+.cp-table th.cp-o{background:#eef1f5;color:var(--ink);font-weight:700;font-size:12px}
+.cp-table th small{display:block;font-size:9.5px;font-weight:500;color:var(--sub);line-height:1.3;margin-top:2px}
+.cp-table td.cp-sc{background:#e8f1ff;color:var(--ink);font-weight:700;border-left:2px solid #0047d6;border-right:2px solid #0047d6}
+.cp-table tr:last-child td.cp-sc{border-bottom:2px solid #0047d6;border-radius:0 0 10px 10px}
+.cp-table td.cp-o{background:#fff;color:#4a5568}
+.cp-table td em{font-style:normal;font-weight:800;color:#0047d6;background:linear-gradient(transparent 62%,#fffe3f 62%)}
+.cp-note{font-size:11.5px!important;line-height:1.7!important;color:var(--sub);margin:12px 0 0!important}
+.cp-det,.cp-pdet{margin:10px 0 0;border:1px solid var(--line);border-radius:10px;background:#fff}
+.cp-det summary,.cp-pdet summary{cursor:pointer;padding:10px 14px;font-size:13px;font-weight:700;color:var(--blue)}
+.cp-det-b{padding:0 14px 10px}
+.cp-det summary::before,.cp-pdet summary::before{content:none!important;display:none!important}
+.cp-det summary::after,.cp-pdet summary::after{right:12px}
+.cp-det-b p{font-size:11.5px!important;line-height:1.7!important;color:var(--sub);margin:0 0 6px!important}
+.cp-next{margin-top:28px!important;text-align:center}
+.cp-sec{padding-top:56px!important;padding-bottom:56px!important}
+.pf-subj{margin:0 0 14px;padding:14px 12px;border-radius:12px;background:#e8f1ff;text-align:center}
+.cp-price-h{font-size:16px!important;font-weight:800;color:#0047d6;margin:0 0 10px!important}
+.cp-subjs{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:0!important}
+.cp-subj{display:inline-block;min-width:46px;padding:4px 8px;border-radius:99px;color:#fff;font-size:13px;font-weight:700}
+.cp-subj.s0{background:#e2574c}.cp-subj.s1{background:#0050ff}.cp-subj.s2{background:#2f9e5b}.cp-subj.s3{background:#f08c00}.cp-subj.s4{background:#7b4fd6}
+.cp-ptable{width:100%;border-collapse:collapse;font-size:12px;margin:4px 0 10px}
+.cp-ptable th,.cp-ptable td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.cp-ptable th{width:38%;font-weight:700}
+.cp-ptable td b{display:block;font-size:14px}
+.cp-ptable td small{display:block;font-size:10.5px;color:var(--sub);line-height:1.5}
+.cp-ptable tr.sc th,.cp-ptable tr.sc td{background:#e8f1ff;color:#0047d6}
+.rv-note{margin:-4px 0 20px!important;font-size:13px!important}
+.notice-img{margin:36px 0 36px!important}
+.kp,.conn b,.chosen b,.step-em,.cond b{color:var(--blue)!important;font-weight:700;background:linear-gradient(transparent 62%,#fffe3f 62%)}
+.fv-value{text-align:center;font-weight:700;font-size:19px!important;line-height:1.6!important;color:var(--blue);margin:14px 0 6px!important}
+.trust-early{list-style:none!important;padding:0!important;margin:16px 0 0!important;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.trust-early li{background:var(--soft);border-radius:99px;padding:4px 12px;font-size:13.5px;line-height:1.6}
+.trust-early b{color:var(--blue)}
+.cta-ease{list-style:none!important;padding:0!important;margin:6px 0 0!important;text-align:center;font-size:14px;color:var(--ink)}
+.cta-ease li{display:inline-block;margin:2px 6px}
+.cta-ease li::before{content:"✓ ";color:var(--blue);font-weight:700}
+.cta-flow{text-align:center;font-size:14px!important;margin:6px 0 0!important;color:var(--ink)}
+.now-why{font-size:15px!important;color:var(--ink);margin:4px 0 16px!important}
+.vsum{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px!important;margin:8px 0 12px}
+.vsum-h{font-weight:700;margin:0 0 6px!important;font-size:15px!important}
+.vsum dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:14px}
+.vsum dt{font-weight:700;color:var(--blue)}
+.vsum dd{margin:0}
+.ex-lead{margin:14px 0 4px!important;font-size:15px!important;color:var(--sub)}
+.ex2{margin:0 0 6px!important;padding-left:1.2em!important;font-size:15px}
+.ex2 li{margin:2px 0}
+.sol-v12 p{margin:0 0 10px!important;font-size:15px!important}
+.cond-box{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:14px 16px!important;margin:14px 0 16px;text-align:left}
+.cond-h{font-weight:700;font-size:15px!important;margin:0 0 6px!important;color:var(--ink)!important}
+.cond-box ul{margin:0;padding-left:1.2em;font-size:13.5px;line-height:1.75}
+.cond-box li{margin:3px 0}
+.cond-n{font-size:12px!important;color:var(--sub)!important;margin:8px 0 0!important}
+.step{margin:26px 0 0}
+.step-h{font-weight:700;font-size:17px!important;margin:0 0 6px!important;line-height:1.6!important}
+.step-h span{display:inline-block;background:var(--blue);color:#fff;border-radius:6px;font-size:12px;padding:1px 8px;margin-right:8px;vertical-align:2px;letter-spacing:.04em}
+.step-em{display:block;margin-top:8px;font-weight:700;color:var(--ink);background:linear-gradient(transparent 60%,#fffe3f 60%);display:inline}
+.review3{list-style:none!important;padding:0!important;margin:10px 0 12px!important;display:grid;gap:8px}
+.review3 li{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px!important;font-weight:700;font-size:15px}
+.rv{flex:0 0 auto;border-radius:99px;padding:3px 10px;font-size:12px;color:#fff;line-height:1.5}
+.rv1{background:#0050ff}.rv2{background:#e0483e}.rv3{background:#00b8f8}
+.cta-lead{text-align:center;font-weight:700;margin:26px 0 0!important}
+.cycle-box{margin:30px 0 0;padding:18px 16px;border-radius:16px;background:var(--soft);text-align:center}
+.cycle-lead{font-weight:700;color:var(--blue);margin:0!important}
+.wcycle{margin:8px auto 4px!important;max-width:300px!important;width:100%}
+.wcycle svg{width:100%;height:auto;display:block}
+body{padding-bottom:84px}
+.conn{font-size:16px!important;line-height:1.9!important;margin:20px 0 16px!important;color:var(--ink);text-align:left}
+.conn-map{margin:0 0 18px!important;padding-left:0!important;list-style:none!important;font-size:16px}
+.conn-map li{margin:4px 0}
+.conn b{background:linear-gradient(transparent 62%,#fffe3f 62%)}
+.more-voice summary{cursor:pointer;list-style:none;text-align:center;font-weight:700;color:var(--blue);border:1px solid var(--line);border-radius:99px;padding:8px;margin:8px 0}
+.more-voice summary::-webkit-details-marker{display:none}
+.more-voice summary::before,.more-voice summary::after{content:none!important;display:none!important}
+.more-voice[open] summary{display:none}
+.chat-points{margin:6px 0 10px;padding-left:1.2em;font-size:14px}
+.chat-points li{margin:2px 0}
+.chat-img figure{max-width:340px;margin:8px auto}
+.rno{display:inline-block;margin:0 0 6px!important;padding:2px 14px!important;border-radius:99px;background:var(--blue);color:#fff;font-weight:700;font-size:14px!important;line-height:1.6!important}
+.rno b{font-size:18px;margin-left:4px}
+.sub-h{font-size:17px;margin:32px 0 8px;padding-left:10px;border-left:4px solid var(--cyan)}
+.media-line{font-size:14px;color:var(--sub);margin-top:12px}
+.letter img{width:96px;height:96px;border-radius:50%;object-fit:cover}
+.letter figure img{width:100%!important;height:auto!important;border-radius:0!important;object-fit:contain}
+.mission{font-family:"Zen Maru Gothic",sans-serif;font-size:22px;color:var(--blue);margin:10px 0 4px}
+.kakunin{display:inline-block;font-size:11px;color:var(--orange);border:1px dashed var(--orange);border-radius:6px;padding:0 6px;margin:2px 0 0 4px;line-height:1.7;background:#fff}
+footer{font-size:12px;color:var(--sub);text-align:center;padding:24px 0 110px;border-top:1px solid var(--line)}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid var(--line);padding:8px 16px calc(8px + env(safe-area-inset-bottom))}
+.sticky a{margin:0 auto;max-width:640px;padding:12px;font-size:16px}
+@media (min-width:720px){.fv h1{font-size:34px}}
+
+/* ---- 画像＋文章だけの記事にする（枠・カード・ラベルの装飾を外す） ---- */
+.senpai,.eq,.cause-ex li,.sol-d p,.risk,.chosen,.nums div,.role,.tryitems li,.filter,.problem,.solution,.ba-row,.res,.voices li,.easy-cancel,.offer,.price,.izawa-voice{background:none!important;border:none!important;border-radius:0!important;box-shadow:none!important;padding:0!important}
+.pn,.for,.ba-b span,.ba-a span,.rl,.tag,.fv .target{background:none!important;color:inherit!important;border:none!important;padding:0!important;border-radius:0!important;font-size:inherit!important}
+.voices li::after,.tryitems li::before,.journey li::before,.journey li::after,.voices li::before{content:none!important;display:none!important}
+.voices,.tryitems,.cause-ex{list-style:none!important;padding:0!important;display:block!important}
+.voices li,.tryitems li,.cause-ex li{margin:0 0 10px!important;font-weight:400!important}
+.journey{padding-left:1.4em!important;list-style:decimal!important}
+.journey li{padding:0 0 10px!important}
+.nums{display:block!important;text-align:left!important}
+.nums div{margin:0 0 6px}
+.nums b{display:inline!important;font-size:inherit!important;color:inherit!important;font-family:inherit!important}
+.nums small{display:inline!important;font-size:inherit!important;color:inherit!important;margin-left:6px}
+.nums small br{display:none}
+.eq-f{font-size:16px!important}
+.eq-f .hi{background:none!important;color:inherit!important;padding:0!important;text-decoration:underline}
+.chosen{text-align:left!important;font-family:inherit!important;font-size:16px!important}
+.chosen br{display:none}
+.bignum{text-align:left!important;font-size:16px!important}
+.bignum b{font-size:inherit!important;color:inherit!important}
+.roles{display:block!important}
+.role{margin:0 0 8px}
+.role b{display:inline!important;font-size:inherit!important;color:inherit!important}
+.problem h3,.solution h3{font-size:17px!important}
+.ba-row{margin:0 0 10px}
+.ba-h{margin:0!important}
+.res h3{color:inherit!important}
+.band.blue{background:var(--bg)!important;color:var(--ink)!important}
+.band.blue .cta-note{color:var(--sub)!important}
+.offer{text-align:left!important}
+.offer .big{font-size:17px!important}
+.offer .yen{font-size:20px!important;color:inherit!important}
+.offer hr{display:none}
+.price{text-align:left!important}
+.price b{font-size:18px!important;color:inherit!important}
+.photo img{border:none!important}
+header .wrap{height:64px!important}
+header img{height:34px!important}
+.big-author{margin:14px 0 10px!important;align-items:center!important}
+.big-author img{width:96px!important;height:96px!important;border-radius:50%;object-fit:cover}
+.big-author b{font-size:16px!important;line-height:1.5}
+.big-author small{font-size:12px!important;line-height:1.6;display:block;margin-top:4px}
+.izawa-voice{overflow:hidden}
+.izawa-voice img{float:left;width:64px;height:64px;border-radius:50%;object-fit:cover;margin:4px 12px 4px 0}
+.philosophy img{width:136px!important;height:136px!important;margin:0 auto 34px!important}
+/* ---- 行間・余白（参考：/lp/meta/online/blog/a/。短い段落、文ごとに改行、・・・で区切る） ---- */
+body{font-size:16px;line-height:2.0}
+.wrap p{margin:0 0 1.5em}
+.dots{text-align:center;color:#b9c2d6;line-height:1.1;margin:0 0 20px!important;font-weight:700}
+.line-cta{text-align:left}
+/* ---- 代表メッセージを直筆風に（古賀 11/30）：手書き風フォント＋便せんの罫線。文面はテキストのまま ---- */
+.philosophy{font-family:"Klee One","Zen Maru Gothic",sans-serif;background:#fffdf7 repeating-linear-gradient(transparent 0 33px,#f1ece1 33px 34px);background-position:0 22px;padding:28px 22px!important;border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.philosophy p{font-size:15px!important;line-height:34px!important;margin:0 0 34px!important;color:#2b2b2b;letter-spacing:.02em}
+.philosophy .mission{font-family:"Klee One",sans-serif!important;font-size:22px!important;color:var(--blue)!important;line-height:34px!important;margin:0 0 34px!important}
+.philosophy .sign{font-size:17px!important}
+.philosophy .hl{font-style:normal;font-weight:600;color:inherit;background:linear-gradient(transparent 58%,#fff07a 58%,#fff07a 90%,transparent 90%)}
+.philosophy .sign b{font-size:21px;font-weight:600;line-height:34px}
+.line-btn{display:block;max-width:320px;margin:12px auto 6px;text-align:center;background:#fff;color:#06a648;border:2px solid #06c755;text-decoration:none;font-weight:700;font-size:15px;border-radius:99px;padding:10px 12px}
+.line-cta{font-size:14px}
+.line-cta p{font-size:14px!important;margin:0 0 8px!important}
+.line-lead{font-weight:700;color:var(--ink)}
+.line-thanks{font-weight:700;color:var(--blue);margin-bottom:8px!important}
+/* ---- 強弱（古賀 11/30）：結論・数字・解決策・料金は大きく青、無料は赤、注記は小さくグレー ---- */
+h2{font-size:24px!important;color:var(--ink)}
+.rtb > h3,h3{font-size:19px}
+.fv h1{font-size:30px!important;color:var(--ink)}
+.fv .target{color:var(--blue)!important;font-weight:700}
+.cause-result{font-size:19px!important;font-weight:700;color:var(--blue);line-height:1.6;text-align:left!important;margin:18px 0 6px!important}
+.risk{color:var(--sub);font-size:15px}
+.cause-ex li b,.sol-d p b{color:var(--blue);font-size:17px}
+.eq-f{font-size:20px!important;color:var(--ink)}
+.eq-f .hi{color:var(--blue)!important;text-decoration:none!important;font-size:22px}
+.senpai b,.chosen b{color:var(--blue)!important}
+.chosen{font-size:18px!important;font-weight:700}
+.bignum{font-size:18px!important;font-weight:700}
+.bignum b{font-size:40px!important;color:var(--blue)!important;margin:0 4px}
+.nums b{font-size:24px!important;color:var(--blue)!important;font-family:"Zen Maru Gothic",sans-serif!important}
+.nums small{font-size:14px!important;color:var(--ink)!important}
+.price b{font-size:30px!important;color:var(--blue)!important}
+.offer b{color:var(--blue)}
+.offer p:first-of-type b{color:var(--red)!important;font-size:21px}
+.easy-cancel b{color:var(--blue)}
+.offer .cond,.note,.eq-n,.cta-note{font-size:12px!important;color:var(--sub)!important}
+.faq-a{margin:10px 0 0}
+.pf-lead{font-size:14px!important;margin:0 0 10px!important}
+.pf-card{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 10px;background:#fff}
+.pf-gyaku{border-color:#9db8ff;background:#f6f9ff}
+.pf-name{font-weight:700;font-size:16px!important;margin:0 0 6px!important;color:var(--ink)}
+.pf-tags{margin:0 0 6px!important;display:flex;gap:6px;flex-wrap:wrap}
+.pt{font-size:12px;font-weight:700;border-radius:99px;padding:2px 10px;border:1px solid var(--line);color:var(--sub);background:#fff}
+.pt.on{background:var(--soft);border-color:#b9ccff;color:var(--blue)}
+.pt.strong{background:var(--blue);border-color:var(--blue);color:#fff}
+.pf-desc{font-size:14px!important;margin:0 0 8px!important}
+.pf-price{width:100%;border-collapse:collapse;font-size:14px}
+.pf-price th{text-align:left;font-weight:400;color:var(--sub);padding:4px 0;width:46%}
+.pf-price td{text-align:right;padding:4px 0}
+.pf-price b{font-size:18px;color:var(--ink)}
+.pf-note{font-size:13px!important;color:var(--sub);margin:6px 0 0!important}
+.staff{margin:22px 0 8px;padding:16px 12px 12px;border-radius:16px;background:var(--soft);text-align:center}
+.staff-h{font-weight:700;font-size:18px!important;margin:0 0 6px!important;color:var(--ink)}
+.staff-lead{font-size:14px!important;margin:0 0 12px!important;text-align:left}
+.staff-list{list-style:none!important;padding:0!important;margin:0!important;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 8px}
+.staff-list li{width:calc(25% - 6px);min-width:58px;margin:0!important;padding:0!important;line-height:1.3}
+.staff-list img{width:100%;aspect-ratio:1/1;height:auto;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,40,120,.12);margin:0 0 4px!important}
+.staff-list b{display:block;font-size:13px}
+.staff-list span{display:block;font-size:11px;color:var(--sub);white-space:nowrap;letter-spacing:-.02em}
+@media (max-width:340px){.staff-list span{font-size:10px}}
+.staff-note{font-size:12px!important;color:var(--sub);margin:10px 0 0!important;text-align:left}
+.cond-v23{font-size:14px!important;line-height:1.7!important;color:var(--ink)!important;margin:6px 0!important}
+.faq-link{color:var(--blue);font-weight:700;text-decoration:underline}
+#faq-price,#faq-refund{scroll-margin-top:72px}
+.izawa-voice{font-size:16px;font-weight:700;color:var(--ink)}
+.voices li,.tryitems li{font-size:16px}
+.results li{font-size:16px}
+h2 .en{display:none!important}
+.band.soft{background:var(--bg)!important}
+.band{padding:30px 0!important}
+.offer p{margin:0 0 10px}
+.risk{margin:12px 0 0!important}
+.izawa-voice{margin:16px 0 0!important}
+
+/* 11/30 改善指示書で追加 */
+.fv .target{display:inline-block;margin:16px 0 0;font-size:13px;font-weight:700;color:var(--blue);background:var(--soft);border-radius:99px;padding:2px 12px}
+.fv .sub{color:var(--ink)}
+.author{margin:14px 0 4px}
+.author img{width:44px;height:44px}
+.author small{font-size:12px;line-height:1.6}
+.voices li::before{content:none}
+.voices li{border-radius:14px;padding:10px 14px 10px 40px;position:relative}
+.voices li::after{content:"✓";position:absolute;left:14px;top:10px;color:var(--blue);font-weight:700}
+.problems{display:grid;gap:14px;margin:18px 0}
+.problem{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.problem .pn,.solution .pn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;border-radius:99px;padding:0 12px;font-size:13px}
+.problem h3,.solution h3{margin:8px 0 6px;font-size:18px}
+.problem ul{margin:0;padding-left:1.2em;color:var(--sub);font-size:14px}
+.cause-result{font-weight:700;text-align:center;margin:18px 0 8px}
+.risk{background:#fff8ec;border-radius:14px;padding:12px 16px;font-size:14px;margin:12px 0 0}
+.solutions{display:grid;gap:14px;margin:18px 0}
+.solution{background:#fff;border:2px solid var(--blue);border-radius:18px;padding:16px 18px}
+.solution .for{display:block;font-size:12px;color:var(--sub)}
+.solution p{margin:0;font-size:15px}
+.vs{width:100%;border-collapse:collapse;font-size:13px;background:#fff;margin:18px 0}
+.vs th,.vs td{border:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+.vs thead th{background:var(--soft);font-size:12px}
+.vs td.sc{background:#eaf1ff;color:var(--deep);font-weight:700}
+.bignum{text-align:center;font-size:18px;margin:8px 0}
+.bignum b{font-size:40px;color:var(--blue);margin:0 4px;font-family:"Zen Maru Gothic",sans-serif}
+.nums{grid-template-columns:repeat(2,1fr)}
+.role .rl{display:block;font-size:12px;color:var(--sub)}
+.tryitems{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+.tryitems li{background:#fff;border-radius:12px;padding:10px 14px 10px 40px;position:relative;font-weight:700}
+.tryitems li::before{content:"✓";position:absolute;left:14px;color:var(--blue)}
+.filter{margin:16px 0}
+.filter h3{margin:0 0 6px;font-size:17px}
+.offer ol{text-align:left;margin:0 0 8px;padding-left:1.4em}
+.offer ol li{margin:6px 0;font-weight:700}
+.note{font-size:13px;color:var(--sub)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.cause-ex{list-style:none;margin:12px 0;padding:0;display:grid;gap:8px}
+.cause-ex li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14px}
+.sol-d{display:grid;gap:10px;margin:12px 0}
+.sol-d p{margin:0;background:#fff;border-left:4px solid var(--blue);border-radius:10px;padding:10px 14px;font-size:14px}
+.ba{display:grid;gap:12px;margin:18px 0}
+.ba-row{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.ba-h{margin:0 0 6px;font-weight:700}
+.ba-b,.ba-a{margin:4px 0;font-size:14px}
+.ba-b span,.ba-a span{display:inline-block;font-size:11px;font-weight:700;border-radius:99px;padding:0 8px;margin-right:6px}
+.ba-b span{background:var(--soft);color:var(--sub)}
+.ba-a span{background:var(--blue);color:#fff}
+.ba-a{color:var(--deep);font-weight:700}
+.easy-cancel{background:#eaf1ff;border-radius:12px;padding:10px 12px;font-size:15px;margin:10px 0 0}
+.chosen{text-align:center;font-family:"Zen Maru Gothic",sans-serif;font-size:18px;line-height:1.7;background:var(--soft);border-radius:16px;padding:16px;margin:0 0 18px}
+.chosen b{color:var(--blue)}
+.eq{background:var(--soft);border-radius:16px;padding:14px 12px;text-align:center;margin:0 0 6px}
+.eq-f{font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:19px;margin:0}
+.eq-f .hi{color:#fff;background:var(--blue);border-radius:8px;padding:0 6px}
+.eq-c{margin:4px 0 0;font-size:14px}
+.eq-n{margin:4px 0 0;font-size:11px;color:var(--sub)}
+.senpai{background:#fff;border-left:5px solid var(--blue);border-radius:12px;padding:14px 16px;font-size:15px;margin:0 0 8px}
+.offer-lead{font-family:"Zen Maru Gothic",sans-serif;font-size:18px;line-height:1.6;margin:0 0 14px}
+.offer-lead b{color:var(--red);font-size:22px}
+.philosophy{max-width:600px}
+.philosophy .mission{text-align:center;font-size:26px;margin:0 0 16px}
+.philosophy img{display:block;width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto 20px}
+.philosophy p{font-size:15px;line-height:2;margin:0 0 14px}
+.philosophy .sign{text-align:right;margin-top:24px}
+
+/* ===== v2.7 文字のデザイン（画像はそのまま・LP_REDESIGN=v27） ===== */
+body.v27{font-size:19px;line-height:1.85;--ink:#333333;color:#333333;font-weight:600}   /* 12/3 古賀：普通の黒字を少し太く、真っ黒ではなく少しグレーに */
+.v27 .note,.v27 .cond,.v27 .eq-n,.v27 small,.v27 .pr,.v27 footer{font-weight:400}
+.v27 .band{padding:24px 0!important}
+.v27 .wrap p{margin:0 0 1em}
+.v27 p,.v27 li{text-wrap:pretty}
+.v27 .photo{margin:10px 0}
+.v27 .conn{font-size:20px!important;line-height:1.8!important;margin:14px 0 12px!important}
+.v27 .conn b,.v27 .conn .kp{color:var(--blue);font-weight:800}
+.v27 h2{font-size:clamp(25px,7.6vw,30px)!important;line-height:1.4!important;text-wrap:balance}
+.v27 h3,.v27 .rtb > h3{font-size:clamp(21px,6.2vw,24px)!important;line-height:1.45!important}
+.q27{text-align:center!important;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;line-height:1.35!important;margin:18px 0 10px!important;text-wrap:balance}
+.q27 span{display:block;font-size:clamp(20px,6vw,24px);color:var(--ink)}
+.q27 strong{display:inline-block;font-size:clamp(30px,9.2vw,36px);font-weight:900;color:var(--blue);line-height:1.25;margin:2px 0;background:linear-gradient(transparent 66%,#fffe3f 66%,#fffe3f 92%,transparent 92%)}
+.sc27{display:block;text-align:center;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:clamp(20px,6vw,23px);line-height:1.35;margin:10px 0 14px}
+.sc27 b{display:block;font-size:clamp(30px,9.2vw,36px);color:var(--blue)!important;font-weight:900}
+.v27 .tdl{font-size:20px!important}
+.v27 .tdl span{font-size:13px}
+.v27 .ex-lead,.v27 .ex2{font-size:18px!important}
+.v27 .chosen{font-size:clamp(19px,5.6vw,22px)!important;line-height:1.7!important;text-align:center!important}
+.v27 .chosen b{color:var(--blue)}
+.v27 .rno{font-size:16px}
+.v27 .vsum{padding:16px 18px!important;border:2px solid #d6e2ff!important}
+.v27 .vsum-h{font-size:clamp(19px,5.6vw,22px)!important;font-weight:800!important;color:var(--ink);margin:0 0 10px!important}
+.v27 .vsum dl{font-size:18px!important;line-height:1.65;gap:8px 12px!important}
+.v27 .vsum dt{font-size:16px;white-space:nowrap}
+.v27 .vsum dd:last-of-type{font-weight:800;color:var(--blue);font-size:19px}
+.v27 .step-h{font-size:clamp(19px,5.6vw,22px)!important;line-height:1.45!important}
+.v27 .step p{font-size:18px}
+.v27 .step-em{font-size:19px}
+.v27 .cycle-lead{font-size:clamp(20px,6vw,23px)!important}
+.v27 .cta-lead{font-size:clamp(20px,6vw,24px)!important;font-weight:800;line-height:1.5!important;text-align:center!important}
+.v27 .staff-h{font-size:21px!important}
+.v27 .staff-lead{font-size:17px!important}
+.v27 .faq summary,.v27 details.faq summary{font-size:18px}
+.v27 .brand-final{font-size:clamp(23px,7vw,28px)!important;line-height:1.45!important}
+.v27 .brand-final small{display:block;font-size:15px;color:var(--sub);font-weight:700;margin-top:8px;letter-spacing:.04em}
+
+/* ===== 12/3 古賀：旧ブログLP（/lp/meta/online/blog/a/）と同じ書式 =====
+   書体 ヒラギノ角ゴ／游ゴシック・本文14pt太字・#333・行間1.9・中央揃え／強調18pt＋黄ベタ（#ffff00）／要所は赤#ff0000・青#0000ff／大見出し24pt */
+body.v27{font-family:'Hiragino Sans','Yu Gothic',-apple-system,sans-serif!important;color:#333!important;--ink:#333}
+.v27 h1,.v27 h2,.v27 h3,.v27 .q27,.v27 .sc27,.v27 .step-h,.v27 .chosen,.v27 .cta-lead,.v27 .brand-final,.v27 .cycle-lead,.v27 .staff-h{font-family:'Hiragino Sans','Yu Gothic',-apple-system,sans-serif!important}
+.v27 .conn,.v27 .step p,.v27 .cycle-box p,.v27 .chosen,.v27 .cta-lead,.v27 .staff-lead,.v27 .ex-lead{font-size:14pt!important;font-weight:700!important;line-height:1.9!important;color:#333!important;text-align:center!important;margin:14px 0!important;text-wrap:pretty}
+.v27 .conn b,.v27 .conn strong,.v27 .step p b,.v27 .chosen b{color:#0000ff!important;font-weight:700!important;background:none!important}
+.v27 b.kp,.v27 .kp{font-size:18pt!important;background:#ffff00!important;color:#333!important;font-weight:700!important;padding:0!important}
+.v27 .ex2{list-style:none!important;padding:0!important;text-align:center!important;font-size:14pt!important;font-weight:700!important;line-height:1.9!important}
+.v27 .ex2 li{margin:4px 0}
+.v27 .ex2 li:before{content:"「";content:none}
+.q27 span{font-size:14pt!important;font-weight:700!important;color:#333!important}
+.q27 strong{font-size:24pt!important;font-weight:700!important;color:#ff0000!important;background:#ffff00!important;line-height:1.4!important;padding:0 2px}
+.sc27{font-size:14pt!important;font-weight:700!important;color:#333!important}
+.sc27 b{font-size:24pt!important;color:#0000ff!important;background:none!important}
+.v27 .conn .sc27 b{display:inline-block;background:linear-gradient(transparent 60%,#ffff00 60%)!important;padding:0 4px}   /* 12/3 古賀：黄色のライン */
+.v27 .conn .sc27 b{color:#ff0000!important}   /* 12/3 古賀：「スタディコーチ。」を赤文字に（黄色のラインはそのまま） */
+.v27 .tdl{font-size:14pt!important;color:#333}
+.v27 .step-h{font-size:18pt!important;text-align:center!important}
+.v27 .brand-final{font-size:18pt!important;color:#333!important}
+.v27 h2{font-size:min(24pt,7.6vw)!important;color:#333!important}
+.v27 .conn,.v27 .str27,.v27 .step p,.v27 .cycle-box p,.v27 .chosen,.v27 .cta-lead,.v27 .staff-lead,.v27 .ex-lead,.v27 .ex2,.v27 .q27,.v27 .sc27,.v27 .step-h,.v27 .brand-final{word-break:keep-all;overflow-wrap:anywhere}   /* 文節（<wbr>）でだけ改行 */
+.v27 .wrap:not(.philosophy):not(.line-cta) > p:not(.cond):not(.note):not(.eq-n):not(.rno):not(.pr):not(.q27):not(.str27):not(.tdl):not(.cta-lead):not(.brand-final){font-size:14pt!important;font-weight:700!important;line-height:1.9!important;color:#333!important;text-align:center!important;margin:14px 0!important;word-break:keep-all;overflow-wrap:anywhere}   /* 旧ブログLPは全段落が中央・太字 */
+.v27 .pr{font-family:"Noto Sans JP",sans-serif!important;font-size:11px!important;font-weight:400!important;color:var(--sub)!important;text-align:left!important;margin:6px 0 0!important}   /* 12/3 古賀：冒頭のPR表記は元のまま */
+.v27 .conn b.ry27{color:#ff0000!important;background:#ffff00!important;font-size:18pt!important}
+.v27 .philosophy{font-weight:400;color:#2b2b2b}
+.v27 .philosophy p:not(.mission):not(.sign){text-align:left!important}   /* 12/3 古賀：最後の代表メッセージは左揃え（書式は v2.5.11 のまま） */
+.v27 .philosophy .sign{text-align:right!important}   /* 12/3 古賀：署名だけ右揃え */
+.v27 .tdl.tdl-m{margin:14px 0 10px!important}   /* 12/3 v2.7.10：問いかけ→東大式メソッドの余白 32→14px（ここだけ） */
+.v27 .tdl.tdl-m span{font-size:22px!important;padding:6px 22px!important;letter-spacing:.06em;margin-bottom:0!important}   /* 東大式メソッドを 13→22px */
+.v27 .tdl b.ry27,.v27 h2 b.ry27{color:#ff0000!important;background:#ffff00!important;font-size:1.15em;font-weight:800}
+.v27 .tdl.tdl-c{font-size:18pt!important;line-height:1.5!important;margin:22px 0 10px!important}
+.tr27{text-align:center!important;font-size:18pt!important;font-weight:700!important;line-height:1.6!important;color:#333!important;margin:14px 0 16px!important;word-break:keep-all;overflow-wrap:anywhere}
+.tr27 b{background:#ffff00;color:#333}
+.v27 .line-cta{text-align:center!important;font-weight:400}   /* 12/3 v2.8.1：LINEの案内は本文より一段小さく（本命は無料相談） */
+.v27 .line-cta .line-lead{font-size:17px!important;font-weight:700!important;color:#333!important;margin:0 0 6px!important}
+.v27 .line-cta p:not(.line-lead){font-size:15px!important;font-weight:400!important;line-height:1.8!important;color:#333!important}
+.v27 .conn b:not(.kp):not(.ry27),.v27 .chosen b:not(.kp),.v27 .step p b,.v27 .str27 .bl{background:linear-gradient(transparent 60%,#ffff00 60%)!important;padding:0 2px}   /* 12/3 v2.8.2 古賀：青文字の下に黄色のライン（塗りつぶし＝最重要、青＋ライン＝その次） */
+.str27{font-size:14pt!important;font-weight:700!important;color:#333!important;text-align:center!important;line-height:1.9!important;margin:14px 0!important}
+.str27 .on{display:inline-block;font-size:18pt;background:#ffff00;margin:2px 0;color:#333}   /* 12/3 古賀：オンラインだから全国どこからでも＝黒文字×黄色塗り（赤はやめた） */
+.str27 .bl{color:#0000ff}
+</style>
+</head>
+<body class="v27">
+<header><div class="wrap"><img src="img/sc-logo.png?v=b7db55eb" alt="スタディコーチ"></div></header>
+
+<!-- ===== FV：ターゲットと悩み → 記事で分かること → 代表の名乗り → CTA ===== -->
+<section class="fv"><div class="wrap">
+<p class="pr">PR：株式会社Builds</p>
+<h1 class="sr-only">「勉強してるのに、模試になると<wbr>解けない」</h1>
+<figure class="photo gimg fvimg"><img src="img/C-KO-FV.webp?v=11cc9494" alt="毎日勉強しているのに、模試の点が伸びない高1・高2のあなたへ。「勉強してるのに、模試になると解けない」" width="1200" height="1438"></figure>
+<figure class="photo gimg"><img src="img/C-KO-INTRO.webp?v=75742a2c" alt="はじめまして。東大式個別指導塾スタディコーチ代表の伊澤航太郎です。東京大学農学部卒業と同時に創業。YouTube「令和の虎Youth」に4年以上出演中。YouTubeチャンネル登録者4.5万人。その勉強を、自力で解ける力につなげよう。" width="1200" height="874"></figure>
+
+
+<a class="cta" href="https://studycoach.co.jp/online-meta01/?utm_source=meta&amp;utm_medium=bloglp&amp;utm_campaign=onlinemeta-ko-c&amp;utm_content=cta1">点数の<wbr>伸ばし<wbr>方を<wbr>無料で<wbr>相談する<small><wbr>入塾を<wbr>決めていなくても<wbr>OK</small></a>
+
+</div></section>
+
+<!-- ===== 共感 ===== -->
+<section class="band soft"><div class="wrap">
+<h2 class="sr-only"><span class="en">VOICE</span>こんなお悩みはありませんか？</h2>
+<figure class="photo gimg"><img src="img/C-KO-02.webp?v=411c0fe2" alt="こんなお悩み、ありませんか？解説を閉じると解けない／単語を覚えても長文が読めない／同じ問題で間違える／勉強しても点数が伸びない" loading="lazy" width="1122" height="1402"></figure>
+</div></section>
+
+<!-- ===== ①解決できそう：原因（2つ）→ 結果 → 放置リスク ===== -->
+<section class="band"><div class="wrap">
+<h2 class="sr-only"><span class="en">CAUSE</span>「分かった」と<wbr>「自力で<wbr>解ける」の<wbr>間には、差がある</h2>
+<p class="q27"><span>そもそも、点数を<wbr>伸ばすには</span><strong><wbr>何が<wbr>必要</strong><span>なんだろう？</span></p><p class="tdl tdl-m"><span>東大式メソッド</span></p>
+<figure class="photo gimg"><img src="img/C-KO-EQ.webp?v=8845db62" alt="成績を伸ばす3つの要素：成績＝勉強時間×やり方×理解度。勉強時間＝勉強する時間を確保する／やり方＝何を、どう勉強するか／理解度＝自力で解けるまで身につける。自力で解けるまで理解することが大切。" loading="lazy" width="1448" height="1086"></figure>
+<p class="eq-n" style="text-align:center">※東大式メソッドは、東大生コーチの<wbr>受験経験をもとにした、スタディコーチの<wbr>学習改善の<wbr>考え方です。</p>
+<p class="tdl tdl-c"><span>東大生コーチが<wbr>考える</span><wbr>「分かったのに<wbr>解けない」<br><b class="ry27">2つの<wbr>原因</b></p>
+<figure class="photo gimg"><img src="img/C-KO-03.webp?v=d86c1fdb" alt="分かった≠自力で解ける：確かめていない／原因を分析していない" loading="lazy" width="1254" height="1254"></figure>
+<p class="ex-lead">例えば、</p><ul class="ex2"><li>解説を<wbr>閉じると、どこから<wbr>手をつければいいか<wbr>分からない。</li><li>公式は<wbr>覚えていても、いつ<wbr>使えばいいか<wbr>分からない。</li></ul>
+<figure class="photo gimg"><img src="img/C-KO-SOL.webp?v=8d4dbff7" alt="分かったつもりを、自力で解ける力に。その結果：勉強しても、同じ苦手や間違いが残ってしまう。必要なのは、この2つ：①逆授業で自分の言葉で説明する ②原因に合わせて復習・演習する" loading="lazy" width="1122" height="1402"></figure>
+</div></section>
+
+<!-- ===== ①解決できそう：原因2つに解決策2つを対応 → 一人との違い → 結果（本人・親）→ CTA ===== -->
+<section class="band soft"><div class="wrap">
+<h2 class="sr-only"><span class="en">METHOD</span>「分かった」を<wbr>「解ける」に<wbr>変える。</h2>
+<p class="conn"><span class="sc27">そんなときこそ、<b>スタディコーチ。</b></span>難関大学の<wbr>先輩コーチと<wbr>理解を<wbr>確かめて、<b>自力で<wbr>解ける<wbr>問題を<wbr>増やします</b>。</p><p class="str27"><span class="on">オンラインだから、<br>全国どこからでも。</span><br><span class="bl">東大生コーチ</span>が<wbr>毎日の<wbr>学習を<wbr>サポート！</p><p class="note">※逆授業は、逆授業付きコースで<wbr>行います。料金はよくあるご質問をご覧ください。</p><figure class="photo gimg"><img src="img/C-KO-METHOD-DETAIL.webp?v=f7432ce6" alt="『分かった』を『解ける』に。①自分が先生役になって説明する ②分かったつもりを見つける ③苦手の原因に合わせて復習する ④自力で解ける問題を増やす" loading="lazy" width="1122" height="1402"></figure>
+
+
+<p class="conn">今の<wbr>勉強に<wbr>「説明で<wbr>確かめる」を<wbr>加えると、<b class="kp">こう<wbr>変わります</b>。</p><figure class="photo gimg"><img src="img/C-KO-05.webp?v=7c8d2426" alt="読んで終わる／説明で確かめる" loading="lazy" width="1254" height="1254"></figure>
+
+<h3 class="sr-only">スタディコーチで、こう<wbr>変わります</h3>
+<figure class="photo gimg"><img src="img/C-KO-06.webp?v=5f2a6d24" alt="自分で解ける手応え" loading="lazy" width="1254" height="1254"></figure>
+
+<figure class="photo gimg izimg"><img src="img/C-KO-IZ1.webp?v=1bba376e" alt="スタディコーチ代表 伊澤航太郎より：勉強ができないことと、勉強ができるようにならないことは、まったく違います。正しい方向と、それを一緒に確かめてくれる人がいれば、人はきっかけ一つで変われます。" loading="lazy" width="1200" height="792"></figure>
+<a class="cta" href="https://studycoach.co.jp/online-meta01/?utm_source=meta&amp;utm_medium=bloglp&amp;utm_campaign=onlinemeta-ko-c&amp;utm_content=cta4"><wbr>点数の<wbr>伸ばし<wbr>方を<wbr>無料で<wbr>相談する<small><wbr>入塾を<wbr>決めていなくても<wbr>OK</small></a>
+</div></section>
+
+<!-- ===== ②信頼できそう：受験相談の実績＋強み → 担任とコーチ → 合格の声 → メディア ===== -->
+<section class="band"><div class="wrap">
+<h2><span class="en">TRUST</span>スタディコーチが<br>選ばれる<b class="ry27"><wbr>3つの<wbr>理由</b></h2><p class="rno">理由<b>1</b></p>
+<p class="chosen">スタディコーチは、<br><b>勉強しているのに、<br>なかなか<wbr>成果が<wbr>出ない<wbr>高校生</b>に<br>選ばれている、自宅学習の<wbr>コーチング塾です。</p>
+<figure class="photo gimg"><img src="img/C-TRUST-Y.webp?v=e7a67e5e" alt="累計1万人の受験相談実績。オンラインの大学受験指導7年目（2020年〜）、東大・早慶・旧帝大の現役の先輩コーチ300名超、100人中98人が翌月も継続（月次平均継続率98%）、オンライン＋全国17校舎。メディアでも紹介されています：TV番組で東大式「逆授業」が紹介、毎日新聞に「オンライン自宅学習支援」で掲載" loading="lazy" width="1016" height="1548"></figure>
+<p class="note">※継続率＝毎月の<wbr>在籍者のうち、翌月も<wbr>続ける<wbr>人の<wbr>割合の<wbr>平均。</p>
+
+<div class="rtb">
+<p class="rno">理由<b>2</b></p>
+<h3>合格した<wbr>先輩の<wbr>声</h3>
+<p>スタディコーチで<wbr>合格した<wbr>先輩たちの、実際の<wbr>声です。</p>
+<div class="voice-g"><img src="img/real-voice1.webp?v=2d52f800" alt="合格者の声" loading="lazy" width="1192" height="878"><img src="img/real-voice2.webp?v=cbc62c0a" alt="合格者の声" loading="lazy" width="1184" height="898"><details class="more-voice"><summary>もう<wbr>1人の<wbr>声を<wbr>見る</summary><img src="img/real-voice3.webp?v=367eb157" alt="合格者の声" loading="lazy" width="1186" height="964"></details></div>
+
+</div>
+
+<div class="rtb">
+<p class="rno">理由<b>3</b></p>
+<h3 class="sr-only">担任と<wbr>コーチ、2人で<wbr>支えます</h3>
+<figure class="photo gimg"><img src="img/C-ROLES.webp?v=a38dcd13" alt="担任とコーチ、2人で支えます。担任＝監督：受験のプロの社員、合格までの全体戦略を設計。コーチ＝先輩：東大・早慶・旧帝大の現役大学生、毎週の振り返りで自宅学習を改善。全国どこからでも、志望校や学習スタイルに合ったコーチを選べる" loading="lazy" width="1122" height="1402"></figure>
+
+<figure class="photo gimg"><img src="img/C-COACH-L.webp?v=3722bc78" alt="コーチは、こんな先輩たちです。東京大学 理科二類 谷藤沙帆コーチ「受験に関する情報を得ることが難しい環境から東京大学に合格することができました。」東京大学 工学部 新地涼介コーチ「受験時代に塾に通うことは全くなく、勉強の週間計画や学期計画を立てて体系的に勉強をしてきました。」" loading="lazy" width="1200" height="1500"></figure>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<a class="cta" href="https://studycoach.co.jp/online-meta01/?utm_source=meta&amp;utm_medium=bloglp&amp;utm_campaign=onlinemeta-ko-c&amp;utm_content=cta6">電話で<wbr>無料相談する<small><wbr>1分で<wbr>申し込み・こちらからお電話します</small></a>
+</div></section>
+
+<!-- ===== 実際の指導の中身（12/1：理由3から独立したセクションに） ===== -->
+<section class="band"><div class="wrap">
+<h2><span class="en">STEP</span>実際の<wbr>指導の<wbr>中身</h2>
+<p>以下の<wbr>5つの<wbr>ステップで<wbr>自宅学習を<wbr>改善していきます。</p>
+<div class="step"><p class="step-h"><span>STEP 01</span>志望校に<wbr>合わせて<wbr>教材を<wbr>選ぶ</p><p>志望校と<wbr>今の<wbr>学力に<wbr>合わせて、<b class="kp">教材と<wbr>取り組む順番</b>を<wbr>決めます。</p><figure class="photo gimg"><img src="img/C-STEP1.webp?v=ce250d14" alt="実際の年間計画表の一部：志望校、STEP・単元、教材名、所要勉強時間、優先順位" loading="lazy" width="1200" height="1329"></figure></div>
+<div class="step"><p class="step-h"><span>STEP 02</span>合格までの<wbr>年間計画を<wbr>立てる</p><p>志望校から<wbr>逆算し、<b class="kp">週ごとの<wbr>学習計画</b>を<wbr>立てます。</p><figure class="photo gimg"><img src="img/C-STEP2.webp?v=209bc005" alt="実際の年間計画表の一部：教材ごとに、週ごとに進める範囲" loading="lazy" width="1200" height="913"></figure></div>
+<div class="step"><p class="step-h"><span>STEP 03</span>毎日の<wbr>学習計画に<wbr>落とし<wbr>込む</p><p>毎週の<wbr>指導で、<b class="kp">1週間の<wbr>目標と<wbr>毎日の<wbr>学習内容</b>を<wbr>決めます。</p><figure class="photo gimg"><img src="img/C-STEP3.webp?v=f6f46aee" alt="実際の生徒の週間計画表：教材ごとの今週のto do と、1日ごとのto do（4月15日の列を拡大）" loading="lazy" width="1200" height="1425"></figure></div>
+<div class="step"><p class="step-h"><span>STEP 04</span>計画に<wbr>沿って<wbr>学習し、記録する</p><p>毎日の<wbr>学習内容と<b class="kp"><wbr>進み具合を<wbr>記録</b>します。</p><figure class="photo gimg"><img src="img/C-STEP4.webp?v=f8e537ce" alt="実際の生徒の学習記録：1週間（9/23〜9/29）の教材ごと・日ごとの学習時間のグラフと表。合計75時間56分" loading="lazy" width="1200" height="1399"></figure><p>分からない<wbr>問題は、東大質問室で、<b class="kp">その<wbr>場で<wbr>東大生に<wbr>直接質問できます</b>。</p><figure class="photo gimg"><img src="img/C-TODAI-ROOM-BOY.webp?v=b021e8dd" alt="東大生に直接質問し放題！東大質問室：東大生が常駐するオンライン自習室。自分のアイコンで入室／東大生が常駐／会話しながら直接質問／分からない問題をその場で相談。開室時間 平日18:00〜23:00・土日祝13:00〜23:00。※画面はイメージです" loading="lazy" width="1122" height="1402"></figure><figure class="photo gimg"><img src="img/C-TODAI-REAL.webp?v=40885fdf" alt="実際の東大質問室の画面：メタバースの自習室の入口（東大質問室はこちら！ 平日18:00〜23:00・土日祝13:00〜23:00）と、画面を共有しながら問題を質問している様子" loading="lazy" width="1200" height="1670"></figure></div>
+<div class="step"><p class="step-h"><span>STEP 05</span>毎週の<wbr>振り返りで<wbr>勉強の<wbr>質を<wbr>高める</p><figure class="photo gimg"><img src="img/C-REVIEW-DETAIL-C.webp?v=4cc7828d" alt="毎週の振り返りで勉強の質を高める。①学習の振り返り・計画の修正：できなかった原因を考え、次の学習計画に反映 ②逆授業で理解度を確認：学んだ内容を自分の言葉で説明し、理解度を確認。毎週の指導で、勉強のやり方と理解度を改善" loading="lazy" width="1122" height="1402"></figure><p class="note rv-note">※逆授業は、逆授業付きコースで<wbr>行います。</p><figure class="photo gimg"><img src="img/C-STEP5.webp?v=f403956b" alt="実際のオンライン指導の画面：画面共有した年間計画表を見ながら、コーチと生徒が1週間の学習を振り返っている" loading="lazy" width="1200" height="923"></figure></div>
+<div class="cycle-box"><p class="cycle-lead">この<wbr>サイクルを<wbr>毎週繰り返し、<br>勉強の<wbr>質を<wbr>高めます。</p><figure class="photo gimg"><img src="img/C-CYCLE.webp?v=62d4a847" alt="計画→実行→振り返り→改善を、毎週くり返す" loading="lazy" width="1448" height="1086"></figure></div>
+<p class="cta-lead">点につながる<wbr>勉強法、<br>一緒に<wbr>考えてみませんか？</p><a class="cta" href="https://studycoach.co.jp/online-meta01/?utm_source=meta&amp;utm_medium=bloglp&amp;utm_campaign=onlinemeta-ko-c&amp;utm_content=cta5">点数の<wbr>伸ばし<wbr>方を<wbr>無料で<wbr>相談する<small><wbr>入塾を<wbr>決めていなくても<wbr>OK</small></a>
+</div></section>
+
+
+<!-- ===== ③気軽に試せそう：無料体験で相談できること → 流れ（4ステップ）→ 料金 ===== -->
+<section class="band soft"><div class="wrap">
+<h2 class="sr-only"><span class="en">TRY</span>無料体験で、相談できること</h2>
+<figure class="photo gimg izimg"><img src="img/C-KO-IZ2.webp?v=5f9f5e69" alt="スタディコーチ代表 伊澤航太郎より：私たちは、一人ひとりの生徒が持つ可能性を信じています。だからこそ、まずは今の勉強の様子を聞かせてください。" loading="lazy" width="1200" height="792"></figure>
+<p class="tr27">自力で<wbr>解ける<wbr>問題を<wbr>増やす<br><b>勉強法</b>を、無料体験で。</p>
+<figure class="photo gimg"><img src="img/C-TRY-KO.webp?v=914accff" alt="これからの勉強、一緒に考えてみよう。今の勉強法を見直す／自分の課題を整理する／これから何を勉強すべきか考える" loading="lazy" width="1122" height="1402"></figure><p class="conn">申し込みは、<b>あなたから</b>で<wbr>大丈夫です。保護者の<wbr>方と<wbr>一緒に<wbr>参加することもできます。</p>
+<div class="staff"><p class="staff-h">私たちがご相談をお受けします</p><ul class="staff-list"><li><img src="img/staff-matsumoto.webp?v=d324682e" alt="学習相談担当 松本先生" loading="lazy" width="240" height="240"><b>松本先生</b></li><li><img src="img/staff-tsuji.webp?v=c0ef8009" alt="学習相談担当 辻先生" loading="lazy" width="240" height="240"><b>辻先生</b></li><li><img src="img/staff-koga.webp?v=78e8dbc1" alt="学習相談担当 古賀先生" loading="lazy" width="240" height="240"><b>古賀先生</b></li><li><img src="img/staff-nagasaka.webp?v=7f8ca71a" alt="学習相談担当 長坂先生" loading="lazy" width="240" height="240"><b>長坂先生</b></li><li><img src="img/staff-morita.webp?v=28872df0" alt="学習相談担当 森田先生" loading="lazy" width="240" height="240"><b>森田先生</b></li><li><img src="img/staff-so.webp?v=d6eb96ca" alt="学習相談担当 宗先生" loading="lazy" width="240" height="240"><b>宗先生</b></li><li><img src="img/staff-motoyoshi.webp?v=f8819b57" alt="学習相談担当 本吉先生" loading="lazy" width="240" height="240"><b>本吉先生</b></li></ul><p class="staff-note">※実際の<wbr>担当は<wbr>日程によって<wbr>決まり、上記以外の<wbr>スタッフが<wbr>担当する<wbr>場合もあります。</p></div>
+<h3 class="sr-only">無料体験までの<wbr>流れ</h3>
+<figure class="photo gimg"><img src="img/C-FLOW-KO.webp?v=71221a46" alt="無料体験までの流れ：1. フォームからお申し込み：1分で完了します／2. 事前電話面談の日程調整：ご都合のよい日時をうかがいます／3. 事前電話面談（約30分）：あなたの学習状況や、今のお悩みをお聞きします／4. カウンセリング＋無料体験（約90分）：オンラインで、志望校や今の学習状況をふまえて、これからの勉強法を一緒に考えます。親子でのご参加もできます" loading="lazy" width="1200" height="1500"></figure>
+
+</div></section>
+
+<!-- ===== オファー：①無料で相談 ②その場で決めなくていい ③入学金0円・返金保証制度 ===== -->
+<section class="band blue"><div class="wrap">
+<h2 class="sr-only"><span class="en">OFFER</span>まずは、気軽に<wbr>相談してください</h2>
+<figure class="photo gimg"><img src="img/C-KO-OFFER-T.webp?v=4f15a63e" alt="まずは、気軽に相談してください。無料で、点につながる勉強法を、相談できます。その場で入塾を決める必要はありません。特典①：このページからのご相談で、入学金 通常44,000円が0円。特典②：返金保証が使える。約1ヶ月たっぷり試せる。ガイダンスを含め、合計4回のサポートを受けてから判断できる（0回目：担任ガイダンス、1〜3回目：コーチ指導）。万が一合わなければ、受講金額を返金。※手数料1,980円を差し引きます。返金保証には適用条件があります（申請は、4回目のコーチ指導の開始前まで、かつ初回ガイダンスの日から30日以内）。返金保証での解約は、4回目のコーチ指導の開始前まで、かつ初回ガイダンスの日から30日以内に、担任にメールまたはLINEを送るだけ。連絡がなければ、そのまま継続になります。" loading="lazy" width="1200" height="2806"></figure>
+<p class="cond cond-v23">※入学後の<wbr>受講料は<wbr>別途必要です。料金・返金保証の<wbr>詳しい<wbr>条件は<a href="#faq-price" class="faq-link"><wbr>『よくあるご質問』</a>へ。</p><p class="cond cond-v23">※入学金0円の<wbr>適用には、無料体験時に<wbr>本ページをご覧になった<wbr>旨をお伝えください。</p>
+<a class="cta" href="https://studycoach.co.jp/online-meta01/?utm_source=meta&amp;utm_medium=bloglp&amp;utm_campaign=onlinemeta-ko-c&amp;utm_content=cta2">点数の<wbr>伸ばし<wbr>方を<wbr>無料で<wbr>相談する<small><wbr>入塾を<wbr>決めていなくても<wbr>OK</small></a>
+</div></section>
+
+<!-- ===== FAQ ===== -->
+<section class="band"><div class="wrap">
+<h2><span class="en">FAQ</span>よくあるご質問</h2>
+<figure class="photo"><img src="img/real-online_ok.webp?v=bc04675a" alt="部活帰りでも、東京にいなくても、すぐ相談したい時もOK" loading="lazy" width="1280" height="586"></figure>
+<details><summary>入塾するか<wbr>決めていなくても、相談できますか？</summary><p>はい。<br>無料体験は<wbr>今の<wbr>勉強の<wbr>相談の<wbr>場です。<br>入塾するかは、無料体験のあとで<wbr>決めてください。<br>無理な勧誘はしません。</p></details>
+<details id="faq-price"><summary>受講料金はいくらですか？</summary><div class="faq-a"><div class="pf">
+<div class="pf-subj"><p class="cp-price-h">最大5教科7科目をまとめて<wbr>サポート</p><p class="cp-subjs"><span class="cp-subj s0">英語</span><span class="cp-subj s1">数学</span><span class="cp-subj s2">国語</span><span class="cp-subj s3">理科</span><span class="cp-subj s4">社会</span></p></div>
+<p class="pf-lead">スタディコーチでは、成績を<wbr>伸ばすために<b><wbr>「勉強時間・やり<wbr>方・理解度」</b>の<wbr>3つの<wbr>要素を<wbr>大切にしています。<br>学習課題に<wbr>合わせて、2つの<wbr>コースをご用意しています。</p>
+<div class="pf-card">
+<p class="pf-name">大学受験サポートコース</p>
+<p class="pf-tags"><span class="pt on">勉強時間</span><span class="pt on">やり<wbr>方</span><span class="pt">理解度</span></p>
+<p class="pf-desc">勉強時間・やり<wbr>方を<wbr>中心に<wbr>改善する<wbr>コース。学習計画と<wbr>毎週の<wbr>振り返りを<wbr>通じて、自宅学習を<wbr>改善します。</p>
+<table class="pf-price"><tr><th>高校2年生以下</th><td>月額換算<b>39,800円</b>〜</td></tr><tr><th>高校3年生・受験生</th><td>月額換算<b>49,800円</b>〜</td></tr></table>
+</div>
+<div class="pf-card pf-gyaku">
+<p class="pf-name">逆授業付きコース</p>
+<p class="pf-tags"><span class="pt on">勉強時間</span><span class="pt on">やり<wbr>方</span><span class="pt on strong">理解度</span></p>
+<p class="pf-desc">勉強時間・やり<wbr>方に<wbr>加え、<b>逆授業を<wbr>通じて<wbr>理解度にも<wbr>直接アプローチ</b>する<wbr>コース。</p>
+<table class="pf-price"><tr><th>高校2年生以下</th><td>月額換算<b>49,800円</b>〜</td></tr><tr><th>高校3年生・受験生</th><td>月額換算<b>59,800円</b>〜</td></tr></table>
+</div>
+<p class="pf-note">※上記は<wbr>年間パックの<wbr>場合の<wbr>月額換算料金です。6ヶ月・1ヶ月ごとのご契約は、年間パックより<wbr>割高になります。<br>※どちらの<wbr>コースでも、毎週の<wbr>振り返りで<wbr>理解の<wbr>状況を<wbr>確かめます。<br>無料体験では、現在の<wbr>学習状況をお伺いした<wbr>上で、一人ひとりに<wbr>合った<wbr>指導内容をご提案します。</p>
+
+</div></div></details>
+<details id="faq-refund"><summary>返金保証の<wbr>適用条件は？</summary><p>次の<wbr>条件をすべて<wbr>満たす<wbr>場合に<wbr>適用されます。<br>①担任との<wbr>初回ガイダンス（0回目）と、コーチ指導3回の<wbr>合計4回の<wbr>サポートを<wbr>受けてから<wbr>判断できます<br>②申請は、4回目の<wbr>コーチ指導の<wbr>開始前まで、かつ<wbr>初回ガイダンスの<wbr>日（契約開始日）から<wbr>30日以内<br>③学習記録を、コーチに<wbr>週5回以上共有していること<br>返金額から、手数料1,980円を<wbr>差し引きます。<br>ご連絡は、担任に<wbr>メールまたは<wbr>LINEで。<br>連絡がなければ、そのまま<wbr>継続になります。<br>返金額や、支払い方法（年間パック・先払いなど）ごとの<wbr>扱いは、無料体験でご説明します。</p></details>
+<details><summary>高1・高2でも、相談していいですか？</summary><p>はい。<br>早く始めるほど、勉強の<wbr>ズレを<wbr>直せる<wbr>時間が<wbr>残ります。</p></details>
+<details><summary>得意・苦手が<wbr>偏っていても<wbr>相談できますか？</summary><p>はい。<br>科目ごとの<wbr>状況をふまえて<wbr>相談できます。</p></details>
+<details><summary>逆授業とは<wbr>何ですか？</summary><p>勉強した<wbr>内容を、自分が<wbr>先生役になって<wbr>先輩コーチに<wbr>説明する<wbr>時間です。<br>説明する<wbr>中で<wbr>理解があいまいな<wbr>部分を<wbr>見つけ、復習と<wbr>演習につなげます。</p></details>
+<details><summary>親にはどう<wbr>話せばいいですか？</summary><p>申し込みはあなたからで<wbr>大丈夫です。<br>無料体験は<wbr>保護者の<wbr>方と<wbr>一緒の<wbr>参加をおすすめしていて、心配ごとには<wbr>担当がお答えします。</p></details>
+<details><summary>コーチが<wbr>合わなかったら？</summary><p>何度でも<wbr>無料で<wbr>変更できます。</p></details>
+
+</div></section>
+
+<!-- ===== 締め：お悩みに立ち返る一言 → CTA ===== -->
+<section class="band soft"><div class="wrap letter">
+<figure class="photo gimg"><img src="img/C-MSG-KO.webp?v=09affcf7" alt="あなたの頑張りを、合格につながる頑張りに。そして保護者の方にも、安心して応援してもらえるように。まずは、今の勉強について気軽に相談してください。" loading="lazy" width="1200" height="944"></figure>
+<p class="brand-final">全国どこからでも、<br>難関大学への<wbr>逆転合格を。<small>東大式個別指導塾 スタディコーチ</small></p>
+<a class="cta" href="https://studycoach.co.jp/online-meta01/?utm_source=meta&amp;utm_medium=bloglp&amp;utm_campaign=onlinemeta-ko-c&amp;utm_content=cta3">点数の<wbr>伸ばし<wbr>方を<wbr>無料で<wbr>相談する<small><wbr>入塾を<wbr>決めていなくても<wbr>OK</small></a>
+
+</div></section>
+
+<section class="band"><div class="wrap line-cta">
+<p class="line-lead">まずは<wbr>資料だけ<wbr>見てみたい<wbr>方へ</p>
+<p>公式LINEを<wbr>友だち<wbr>追加すると、LINE上の<wbr>申し込みフォームから、サービス資料・料金詳細・体験の<wbr>流れをお受け取りいただけます。<br>強引な勧誘は<wbr>一切ありません。</p>
+<a class="line-btn" href="https://s.lmes.jp/landing-qr/1656179014-DgB1exxn?uLand=p3BjAs">LINEで<wbr>友だち<wbr>追加する</a>
+<p class="note" style="text-align:center">※1タップで<wbr>友だち<wbr>追加ができます<wbr>（資料は<wbr>LINE上の<wbr>フォームからお申し込みください）</p>
+</div></section>
+
+<!-- ===== 代表メッセージ（伊澤さん承認済み 2026.11.30 Slack）。CVではなく理念を伝えてブランド・ロイヤリティを上げる目的。CTAはこの上 ===== -->
+<section class="band"><div class="wrap philosophy">
+<p class="mission">なりたいに、なれる<wbr>未来を。</p>
+<img src="img/real-izawa_photo.webp?v=86d5a03f" alt="スタディコーチ代表 伊澤航太郎" width="512" height="512">
+<p class="line-thanks">最後までご覧いただき、ありがとうございます。</p>
+<p>私たち<wbr>スタディコーチには、本気で<wbr>実現したい<wbr>未来があります。</p>
+<p>それは、<em class="hl">生まれ<wbr>育った<wbr>場所や、今の<wbr>学力、周囲の<wbr>環境によって、自分の<wbr>可能性を<wbr>諦めなくてもいい<wbr>世界</em>です。</p>
+<p>「本当はあの<wbr>大学に<wbr>行きたい」「もっと<wbr>勉強ができるようになりたい」「今の<wbr>自分を<wbr>変えたい」。そんな<wbr>想いを<wbr>持っているにもかかわらず、何から<wbr>始めればいいのか<wbr>分からず、自分の<wbr>可能性を<wbr>十分に<wbr>発揮できていない<wbr>生徒たちが、全国にはたくさんいます。</p>
+<p><em class="hl">勉強ができないことと、勉強ができるようにならないことは、全く違います。</em></p>
+<p>適切な目標があり、努力の<wbr>方向性が<wbr>分かり、自分の<wbr>可能性を<wbr>信じてくれる<wbr>人がそばにいる。そして、小さな<wbr>成功体験を<wbr>積み重ねることで、「自分にもできるんだ」と<wbr>思えるようになる。</p>
+<p>私たちは、<em class="hl">人はきっかけ<wbr>一つで<wbr>変われる</em>と<wbr>信じています。</p>
+<p>だからこそ、スタディコーチでは、単に<wbr>勉強を<wbr>教えるのではなく、生徒一人ひとりの<wbr>普段の<wbr>学習に<wbr>向き合うことを<wbr>大切にしています。</p>
+<p>目標を<wbr>決め、計画を<wbr>立て、実行し、振り返る。ただ<wbr>勉強をやらされるのではなく、自分で<wbr>考え、自分の<wbr>意志で<wbr>目標に<wbr>向かって<wbr>進んでいけるようになる。それが、私たちの<wbr>目指す教育です。</p>
+<p>そして、住んでいる<wbr>場所によって、教育の<wbr>機会や<wbr>目指せる<wbr>未来が<wbr>変わってしまう<wbr>社会を<wbr>変えたい。</p>
+<p>オンラインという<wbr>手段を<wbr>通じて、全国どこにいても、憧れの<wbr>先輩と<wbr>出会い、質の<wbr>高い指導を<wbr>受け、自分の<wbr>可能性を<wbr>広げられる<wbr>環境を<wbr>届けたいと<wbr>思っています。</p>
+<p>どこに<wbr>住んでいても、どのような<wbr>環境にいても、誰もが<wbr>自分の<wbr>可能性を<wbr>信じ、なりたい<wbr>自分に<wbr>向かって<wbr>挑戦できる。そんな<wbr>社会を、私たちは<wbr>本気で<wbr>実現したいと<wbr>思っています。</p>
+<p><em class="hl">今の<wbr>成績だけで、未来の<wbr>可能性を<wbr>決めないでほしい。</em>自分には<wbr>無理だと、挑戦する<wbr>前から<wbr>諦めないでほしい。</p>
+<p>私たちは、一人ひとりの<wbr>生徒が<wbr>持つ可能性を<wbr>信じています。</p>
+<p>第一志望校への<wbr>合格はもちろん、その<wbr>挑戦を<wbr>通じて、<em class="hl">自分自身を<wbr>信じられるようになること</em>。そんな<wbr>変化を、生徒の<wbr>皆さんと、そして<wbr>保護者の<wbr>皆さまと<wbr>一緒に<wbr>喜びたいと<wbr>思っています。</p>
+<p>スタディコーチとの<wbr>出会いが、皆さんの<wbr>目指す未来への<wbr>大きな<wbr>一歩となることを、心から<wbr>願っています。</p>
+<p class="sign">東大式個別指導塾<br>スタディコーチ代表<br><b>伊澤 航太郎</b></p>
+</div></section>
+
+<footer>PR：株式会社Builds｜スタディコーチ</footer>
+<div class="sticky"><a class="cta" href="https://studycoach.co.jp/online-meta01/?utm_source=meta&amp;utm_medium=bloglp&amp;utm_campaign=onlinemeta-ko-c&amp;utm_content=sticky">点数の<wbr>伸ばし<wbr>方を<wbr>無料で<wbr>相談する</a></div>
+<script>document.addEventListener('click',function(e){var a=e.target.closest('a.faq-link');if(!a)return;['faq-price','faq-refund'].forEach(function(i){var d=document.getElementById(i);if(d)d.open=true})});</script>
+</body>
+</html>
